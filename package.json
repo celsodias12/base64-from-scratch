@@ -15,9 +15,9 @@
   "license": "ISC",
   "devDependencies": {
     "@types/node": "^20.4.8",
-    "@vitest/ui": "^0.34.1",
+    "@vitest/ui": "^4.1.8",
     "tsx": "^3.12.7",
     "typescript": "^5.1.6",
-    "vitest": "^0.34.1"
+    "vitest": "^4.1.8"
   }
 }
